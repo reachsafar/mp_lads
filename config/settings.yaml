@@ -1,0 +1,37 @@
+# MPLAD Insight Configuration
+
+paths:
+  raw_file: "data/raw/MPLADS.csv"
+  raw_sep: ";"
+  sample_file: "data/raw/SAMPLE_mplads_works.csv"
+  sample_sep: ","
+  clean_file: "data/processed/mplads_clean.csv"
+  cleaning_log: "data/processed/cleaning_log.csv"
+  flagged_file: "data/processed/flagged_records.csv"
+  anomaly_summary_file: "data/processed/anomaly_summary.csv"
+  processed_dir: "data/processed"
+  powerbi_dir: "data/processed/powerbi"
+  figures_dir: "reports/figures"
+
+cleaning:
+  amount_unit: "INR"
+  dayfirst: true
+  drop_exact_duplicates: true
+
+metrics:
+  # Snapshot date for days_since_sanction (YYYY-MM-DD, or null for today)
+  snapshot_date: "2024-03-31"
+
+anomalies:
+  # R1_OVERSPEND: expenditure > sanctioned_amount * (1 + overspend_tolerance)
+  overspend_tolerance: 0.0
+  # R2_LONG_ONGOING: Ongoing and days_since_sanction > long_ongoing_days
+  long_ongoing_days: 730
+  # R3_NO_EXPENDITURE: sanctioned > no_expenditure_days ago and expenditure == 0
+  no_expenditure_days: 365
+  # R4_NEAR_DUPLICATE: same district + category + description similarity >= threshold + dates within days
+  near_dup_similarity: 0.90
+  near_dup_days: 30
+  # R5_HIGH_COST_IQR: sanctioned_amount > Q3 + iqr_k * IQR, skip groups < iqr_min_group_size
+  iqr_k: 1.5
+  iqr_min_group_size: 8

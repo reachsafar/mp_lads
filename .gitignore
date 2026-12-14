@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Large/generated data outputs (keep raw untouched, ignore sample/processed if desired)
+data/interim/
+data/processed/*.csv
+data/processed/powerbi/*.csv
+reports/figures/*.png

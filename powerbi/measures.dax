@@ -1,0 +1,50 @@
+// MPLAD Insight — DAX Measures
+// Paste these into a dedicated "_Measures" table in Power BI Desktop.
+
+// Total number of recommended/sanctioned works
+Total Works = COUNTROWS(works)
+
+// Total recommended amount in INR
+Total Recommended = SUM(works[recommended_amount])
+
+// Total sanctioned amount in INR (blank if column not populated in current export)
+Total Sanctioned = SUM(works[sanctioned_amount])
+
+// Total expenditure in INR
+Total Expenditure = SUM(works[expenditure])
+
+// Remaining unspent amount (Sanctioned - Expenditure)
+Remaining = [Total Sanctioned] - [Total Expenditure]
+
+// Overall fund utilisation percentage (guarded against divide-by-zero)
+Utilisation % =
+DIVIDE(
+    [Total Expenditure],
+    [Total Sanctioned],
+    BLANK()
+)
+
+// Average cost per work (uses sanctioned_amount when available, falls back to recommended_amount)
+Avg Project Cost =
+VAR AvgSanctioned = AVERAGE(works[sanctioned_amount])
+RETURN
+IF(
+    NOT ISBLANK(AvgSanctioned),
+    AvgSanctioned,
+    AVERAGE(works[recommended_amount])
+)
+
+// Status counts
+Completed Count = CALCULATE(COUNTROWS(works), works[status] = "Completed")
+Ongoing Count   = CALCULATE(COUNTROWS(works), works[status] = "Ongoing")
+Pending Count   = CALCULATE(COUNTROWS(works), works[status] = "Pending")
+
+// Completion rate %
+Completion Rate % = DIVIDE([Completed Count], [Total Works], 0)
+
+// Flagged for review counts
+Flagged Count = COUNTROWS(flagged_records)
+
+Flagged Distinct Works = DISTINCTCOUNT(flagged_records[work_id])
+
+Flagged % of Works = DIVIDE([Flagged Distinct Works], [Total Works], 0)

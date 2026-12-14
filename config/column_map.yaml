@@ -1,0 +1,22 @@
+# Canonical Column Mapping
+# Maps raw dataset column names to MPLAD Insight canonical names.
+# Set any unavailable column to null. To switch to a richer eSAKSHI export,
+# update only this file and config/settings.yaml.
+
+work_id: null
+state: "STATE"
+district: null
+constituency: "CONSTITUENCY"
+mp_name: "MP NAME"
+house: "HOUSE"
+financial_year: null
+work_category: "CATEGORY"
+work_description: "WORK"
+implementing_agency: "IDA"
+recommended_amount: "ALLOCATION AMOUNT"
+sanctioned_amount: null
+expenditure: null
+recommendation_date: "RECOMMENDED DATE"
+sanction_date: null
+completion_date: null
+status: "STATUS"

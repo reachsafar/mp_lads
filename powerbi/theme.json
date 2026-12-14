@@ -1,0 +1,32 @@
+{
+  "name": "MPLAD Insight Accessible Theme",
+  "dataColors": [
+    "#1B4F72",
+    "#2E86C1",
+    "#28B463",
+    "#D68910",
+    "#C0392B",
+    "#7D3C98",
+    "#17A589",
+    "#5D6D7E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1C2833",
+  "tableAccent": "#1B4F72",
+  "good": "#28B463",
+  "neutral": "#D68910",
+  "bad": "#C0392B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#1C2833" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 13
+          }
+        ]
+      }
+    }
+  }
+}

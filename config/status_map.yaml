@@ -1,0 +1,21 @@
+# Maps raw status text (case-insensitive, trimmed) to canonical status values:
+# Completed / Ongoing / Pending / Other
+
+"completed": "Completed"
+"work completed": "Completed"
+"closed": "Completed"
+
+"ongoing": "Ongoing"
+"in progress": "Ongoing"
+"under progress": "Ongoing"
+"started": "Ongoing"
+
+"pending": "Pending"
+"unsanctioned": "Pending"
+"sanctioned": "Pending"
+"recommended": "Pending"
+"action pending": "Pending"
+
+"rejected": "Other"
+"dropped": "Other"
+"cancelled": "Other"

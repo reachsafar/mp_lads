@@ -1,0 +1,18 @@
+work_id,state,district,constituency,mp_name,house,financial_year,work_category,work_description,implementing_agency,recommended_amount,sanctioned_amount,expenditure,recommendation_date,sanction_date,completion_date,status
+SAMPLE_W001,Maharashtra,Pune,Pune,Sample MP A,Lok Sabha,2022-23,Roads,Construction of CC road at Village A,PWD Pune,500000,"5,00,000",450000,2022-05-10,2022-06-15,2023-01-20,Completed
+SAMPLE_W002,maharashtra,pune ,Pune,Sample MP A,Lok Sabha,2022-23,roads,Construction of approach road at Village B,PWD Pune,540000,Rs 540000,540000,12/05/2022,20/06/2022,10/02/2023,Work Completed
+SAMPLE_W003,Maharashtra,Nagpur,Nagpur,Sample MP B,Lok Sabha,2023-24,Roads,Repair of village link road at Hingna,ZP Nagpur,550000,550000,300000,2023-07-01,2023-08-10,,Ongoing
+SAMPLE_W004,Karnataka,Bengaluru Rural,Chikkballapur,Sample MP C,Lok Sabha,2023-24,Roads,Asphalting of main street in Devanahalli,PRED Bengaluru,520000,520000,400000,2023-09-01,2023-10-05,,In Progress
+SAMPLE_W005,Karnataka,Mysuru,Mysuru,Sample MP D,Lok Sabha,2023-24,Roads,Culvert and drainage road work at Nanjangud,PWD Mysuru,480000,480000,480000,2023-06-01,2023-07-15,2024-01-10,Completed
+SAMPLE_W006,Tamil Nadu,Madurai,Madurai,Sample MP E,Lok Sabha,2023-24,Roads,Paver block road at Melur Ward 4,DRDA Madurai,510000,510000,250000,2023-11-01,2023-12-01,,Ongoing
+SAMPLE_W007,Bihar,Patna,Patna Sahib,Sample MP F,Lok Sabha,2023-24,Roads,Brick soling road at Danapur,DM Patna,490000,490000,,2023-12-10,2024-01-15,,Pending
+SAMPLE_W008,Rajasthan,Jaipur,Jaipur,Sample MP G,Rajya Sabha,2023-24,Roads,Interlocking tile road at Sanganer,ZP Jaipur,530000,530000,530000,2023-05-05,2023-06-10,2023-11-30,Completed
+SAMPLE_W009,Kerala,Kochi,Ernakulam,Sample MP H,Lok Sabha,2023-24,Drinking Water,Overhead water tank at Aluva,KWA Ernakulam,800000,800000,700000,2023-06-01,2023-07-01,2024-01-15,Completed
+SAMPLE_W010,Kerala,Kochi,Ernakulam,Sample MP H,Lok Sabha,2023-24,Drinking Water,Tube well and handpump at Perumbavoor,KWA Ernakulam,9500000,9500000,9000000,2023-07-01,2023-08-01,2024-02-01,Completed
+SAMPLE_A01,Maharashtra,Pune,Pune,Sample MP A,Lok Sabha,2022-23,Roads,Widening of internal road at Kothrud,PWD Pune,500000,500000,625000,2022-08-01,2022-09-01,2023-03-15,Completed
+SAMPLE_A02,Uttar Pradesh,Lucknow,Lucknow,Sample MP I,Lok Sabha,2021-22,Roads,Construction of link road at Mohanlalganj,PWD Lucknow,500000,500000,150000,2021-06-01,2021-07-15,,Ongoing
+SAMPLE_A03,Bihar,Gaya,Gaya,Sample MP J,Lok Sabha,2022-23,Roads,Rural road repair at Bodh Gaya,DM Gaya,500000,500000,0,2022-06-01,2022-07-01,,Ongoing
+SAMPLE_A04,Maharashtra,Pune,Pune,Sample MP A,Lok Sabha,2022-23,Roads,Construction of CC road at Village A.,PWD Pune,500000,500000,450000,2022-05-15,2022-06-20,2023-02-01,Completed
+SAMPLE_A05,Gujarat,Ahmedabad,Ahmedabad East,Sample MP K,Lok Sabha,2023-24,Roads,High-specification arterial road at Sanand,R&B Ahmedabad,5000000,5000000,4800000,2023-08-01,2023-09-01,2024-02-20,Completed
+SAMPLE_A06,Odisha,Cuttack,Cuttack,Sample MP L,Lok Sabha,2023-24,Roads,Drainage and road repair at Salipur,DRDA Cuttack,500000,-250000,100000,2023-10-15,2023-09-01,,Ongoing
+SAMPLE_W001,Maharashtra,Pune,Pune,Sample MP A,Lok Sabha,2022-23,Roads,Construction of CC road at Village A,PWD Pune,500000,"5,00,000",450000,2022-05-10,2022-06-15,2023-01-20,Completed
